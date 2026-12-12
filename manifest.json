@@ -1,12 +1,20 @@
 {
   "apks": [
     {
+      "name": "ZYRONLY",
+      "description": "APK vault build. Read-only installer.",
+      "version": "1.3.1",
+      "size": "180 KB",
+      "date": "2026-12-12",
+      "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v1.3.1/ZYRONLY.apk"
+    },
+    {
       "name": "Zyron App 26.70",
       "description": "Latest version for video making",
       "version": "26.70",
       "size": "362 MB",
       "date": "2026-12-12",
-      "url": "https://github.com/zyronhai-del/zyron-vault/releases/download/v1.2/26.70.apk"
+      "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v1.2/26.70.apk"
     }
   ]
 }
