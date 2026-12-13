@@ -2,22 +2,22 @@
   "apks": [
     {
       "name": "ZYRONLY",
+      "version": "2.2",
       "description": "The vault app itself. Fast and lightweight.",
-      "version": "1.5",
-      "size": "1 MB",
-      "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v1.5/ZYRONLY.apk"
+      "size": "378 KB",
+      "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v2.2/ZYRONLY-2.2.apk"
     },
     {
       "name": "Zyron App 26.70",
-      "description": "Build, explore, and enjoy.",
       "version": "26.70",
+      "description": "Build, explore, and enjoy.",
       "size": "362 MB",
       "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v1.2/26.70.apk"
     },
     {
       "name": "Zyron App 26.70.3 (Backup)",
-      "description": "Build, explore, and enjoy. (Alternative version)",
       "version": "26.70.3",
+      "description": "Build, explore, and enjoy. (Alternative version)",
       "size": "674 MB",
       "url": "https://github.com/zyronhai-del/zyron-vaults/releases/download/v.3/1.26.70.3.apk"
     }
